@@ -235,14 +235,14 @@ num = lambda s: float(str(s).replace("$", "").replace(",", "")) if str(s) not in
 tx = pd.read_csv(os.path.join(CARP, "TransactionHistory.csv")); tx["fecha"] = pd.to_datetime(tx.CreateDate.str[:10], format="%m/%d/%Y")
 tx = tx.sort_values("fecha", kind="stable").reset_index(drop=True)
 P = VV["posiciones"]; clase = dict(zip(P["Símbolo"], P["Clase"]))
-ws = hoja("Vivo_transacciones", "StockTrak: historial de transacciones (14-sep a 25-nov-2026)", "Export TransactionHistory del 25-nov. El historial no incluye la comisión: columna G = 1 si es orden (compra o venta) y H = USD 10 por orden. 'Cash Correction' = flujo externo (USD 30.000 el 13-nov).", [12, 10, 16, 10, 11, 14, 8, 11, 26, 14])
+ws = hoja("Vivo_transacciones", "StockTrak: historial de transacciones (14-sep a 25-nov-2026)", "Export TransactionHistory del 25-nov. El historial no incluye la comisión: columna G = 1 si es orden (compra o venta) y H = USD 10 por orden. 'Cash Correction' = bono de USD 30.000 que depositó Tomás el 13-nov (aporte del cliente, no rentabilidad).", [12, 10, 16, 10, 11, 14, 8, 11, 26, 14])
 cab(ws, 4, 1, ["Fecha", "Símbolo", "Tipo", "Cantidad", "Precio (USD)", "Monto (USD)", "¿Orden?", "Comisión (USD)", "Clase", "Monto neto (USD)"])
 for i, r in tx.iterrows():
     f_ = 5 + i; s = r.Symbol if isinstance(r.Symbol, str) else ""
     put(ws, f"A{f_}", r.fecha.to_pydatetime(), F_IN, "dd-mm-yyyy"); put(ws, f"B{f_}", s, F_IN); put(ws, f"C{f_}", r.TransactionType, F_IN)
     put(ws, f"D{f_}", num(r.Quantity), F_IN, NUM); put(ws, f"E{f_}", num(r.Price), F_IN, "#,##0.0000"); put(ws, f"F{f_}", num(r.Amount), F_IN, USD)
     put(ws, f"G{f_}", f'=IF(OR(ISNUMBER(SEARCH("Buy",C{f_})),ISNUMBER(SEARCH("Sell",C{f_}))),1,0)', fmt=INT)
-    put(ws, f"H{f_}", f"=G{f_}*Supuestos!$B$8", fmt=USD); put(ws, f"I{f_}", clase.get(s, "Flujo externo" if not s else ""), F_IN); put(ws, f"J{f_}", f"=F{f_}-H{f_}", fmt=USD)
+    put(ws, f"H{f_}", f"=G{f_}*Supuestos!$B$8", fmt=USD); put(ws, f"I{f_}", clase.get(s, "Aporte de Tomás (bono)" if not s else ""), F_IN); put(ws, f"J{f_}", f"=F{f_}-H{f_}", fmt=USD)
 NT = 5 + len(tx) - 1; ws.freeze_panes = "A5"
 rng = lambda c: f"Vivo_transacciones!${c}$5:${c}${NT}"
 
@@ -264,7 +264,7 @@ NP = 5 + len(Ps) - 1; put(ws, f"A{NP+1}", "Total", F_B)
 for c in "CDEFGHIJ": put(ws, f"{c}{NP+1}", f"=SUM({c}5:{c}{NP})", F_B, USD)
 # resumen
 fila = 4; cab(ws, fila, 12, ["Resumen de la cuenta", "Valor"])
-res = [("Caja inicial (USD)", 150000, F_IN, USD), ("Flujo externo: Cash Correction 13-nov (USD)", f'=SUMIFS({rng("F")},{rng("C")},"Cash Correction")', F_N, USD),
+res = [("Caja inicial (USD)", 150000, F_IN, USD), ("Aporte de Tomás: bono depositado el 13-nov (USD)", f'=SUMIFS({rng("F")},{rng("C")},"Cash Correction")', F_N, USD),
        ("Valor de la cartera reportado 25-nov (USD)", VV["resumen"]["Valor reportado (USD)"], F_IN, USD), ("Caja reportada 25-nov (USD)", VV["resumen"]["Caja reportada (USD)"], F_IN, USD),
        ("Valor reportado 12-nov, antes del flujo (USD)", 148351.56, F_IN, USD),
        ("Control: G/P total = valor − caja inicial − flujo", f"=M7-M5-M6", F_N, USD), ("Diferencia con la suma de posiciones", f"=M10-H{NP+1}", F_N, USD),
