@@ -1,0 +1,176 @@
+Symbol,TransactionType,CompanyName,Exchange,Quantity,FXRate,Currency,SecurityType,Price,Amount,CreateDate
+APA,Market - Buy,APA Corporation,US,47,1.00,USD,Equities,$45.5700,"-$2,141.7900",11/25/2026 - 15:08
+DLTR,Market - Buy,Dollar Tree Inc,US,14,1.00,USD,Equities,$151.6400,"-$2,122.9600",11/25/2026 - 15:07
+TRV,Market - Buy,Travelers Companies Inc.,US,5,1.00,USD,Equities,$407.6300,"-$2,038.1500",11/25/2026 - 15:07
+VCLT,Market - Sell,"Vanguard Group, Inc. - Vanguard Long-Term Corporate Bond ETF",US,-15,1.00,USD,Equities,$70.7800,"$1,061.7000",11/25/2026 - 14:43
+TLH,Market - Sell,BlackRock Institutional Trust Company N.A. - iShares 10-20 Year Treasury Bond ETF,US,-8,1.00,USD,Equities,$96.6000,$772.8000,11/25/2026 - 14:42
+PSX,Market - Sell,Phillips 66,US,-18,1.00,USD,Equities,$237.1800,"$4,269.2400",11/25/2026 - 14:41
+PANW,Market - Sell,Palo Alto Networks Inc,US,-8,1.00,USD,Equities,$355.6300,"$2,845.0400",11/25/2026 - 14:40
+CRWD,Market - Sell,Crowdstrike Holdings Inc - Ordinary Shares - Class A,US,-11,1.00,USD,Equities,$207.9200,"$2,287.1200",11/25/2026 - 14:40
+L,Dividends,Loews Corp.,US,18,1.00,USD,Equities,$0.0625,$1.1250,11/25/2026 - 00:00
+PANW,Market - Buy,Palo Alto Networks Inc,US,4,1.00,USD,Equities,$349.7000,"-$1,398.8000",11/24/2026 - 10:31
+CRWD,Market - Buy,Crowdstrike Holdings Inc - Ordinary Shares - Class A,US,5,1.00,USD,Equities,$208.6600,"-$1,043.3000",11/24/2026 - 10:30
+TGT,Market - Buy,Target Corp,US,11,1.00,USD,Equities,$174.4300,"-$1,918.7300",11/24/2026 - 10:29
+COST,Dividends,Costco Wholesale Corp,US,2,1.00,USD,Equities,$30.0000,$60.0000,11/24/2026 - 00:00
+PANW,Market - Buy,Palo Alto Networks Inc,US,4,1.00,USD,Equities,$353.2600,"-$1,413.0400",11/23/2026 - 14:42
+RVTY,Market - Sell,Revvity Inc.,US,-1,1.00,USD,Equities,$152.0700,$152.0700,11/23/2026 - 14:42
+REG,Market - Buy,Regency Centers Corporation,US,1,1.00,USD,Equities,$73.1300,-$73.1300,11/23/2026 - 11:03
+KO,Market - Buy,Coca-Cola Co,US,1,1.00,USD,Equities,$96.3000,-$96.3000,11/23/2026 - 11:02
+ATO,Market - Buy,Atmos Energy Corp.,US,1,1.00,USD,Equities,$168.1500,-$168.1500,11/23/2026 - 11:01
+PSX,Market - Buy,Phillips 66,US,1,1.00,USD,Equities,$238.9200,-$238.9200,11/23/2026 - 11:00
+TGT,Market - Buy,Target Corp,US,13,1.00,USD,Equities,$167.4900,"-$2,177.3700",11/23/2026 - 10:59
+DJP,Market - Buy,Barclays Bank PLC - iPath Bloomberg Commodity Total Return ETN,US,10,1.00,USD,Equities,$45.6400,-$456.4000,11/23/2026 - 10:58
+SNA,Market - Sell,"Snap-on, Inc.",US,-1,1.00,USD,Equities,$357.9400,$357.9400,11/23/2026 - 10:56
+HUM,Market - Sell,Humana Inc.,US,-10,1.00,USD,Equities,$386.3400,"$3,863.4000",11/23/2026 - 10:55
+ATO,Dividends,Atmos Energy Corp.,US,11,1.00,USD,Equities,$1.0900,$11.9900,11/23/2026 - 00:00
+SNA,Dividends,"Snap-on, Inc.",US,7,1.00,USD,Equities,$2.7500,$19.2500,11/20/2026 - 00:00
+EVRG,Dividends,Evergy Inc,US,23,1.00,USD,Equities,$0.7225,$16.6175,11/20/2026 - 00:00
+VLO,Market - Sell,Valero Energy Corp.,US,-3,1.00,USD,Equities,$339.2000,"$1,017.6000",11/19/2026 - 10:46
+PSX,Dividends,Phillips 66,US,17,1.00,USD,Equities,$1.3300,$22.6100,11/17/2026 - 00:00
+RSG,Market - Sell,"Republic Services, Inc.",US,-2,1.00,USD,Equities,$255.4900,$510.9800,11/16/2026 - 11:57
+REG,Market - Sell,Regency Centers Corporation,US,-7,1.00,USD,Equities,$76.2700,$533.8900,11/16/2026 - 11:56
+LIN,Market - Sell,Linde Plc.,US,-1,1.00,USD,Equities,$527.8500,$527.8500,11/16/2026 - 11:54
+L,Market - Sell,Loews Corp.,US,-5,1.00,USD,Equities,$112.1800,$560.9000,11/16/2026 - 11:54
+KO,Market - Sell,Coca-Cola Co,US,-8,1.00,USD,Equities,$99.4600,$795.6800,11/16/2026 - 11:53
+EVRG,Market - Sell,Evergy Inc,US,-6,1.00,USD,Equities,$88.2300,$529.3800,11/16/2026 - 11:52
+BRK/B,Market - Sell,Berkshire Hathaway Inc. - Ordinary Shares - Class B,US,-2,1.00,USD,Equities,$595.1500,"$1,190.3000",11/16/2026 - 11:51
+ATO,Market - Sell,Atmos Energy Corp.,US,-4,1.00,USD,Equities,$175.8800,$703.5200,11/16/2026 - 11:51
+DJP,Market - Buy,Barclays Bank PLC - iPath Bloomberg Commodity Total Return ETN,US,86,1.00,USD,Equities,$47.6400,"-$4,097.0400",11/16/2026 - 11:48
+SGOV,Market - Buy,iShares Trust - iShares 0-3 Month Treasury Bond ETF,US,10,1.00,USD,Equities,$100.5800,"-$1,005.8000",11/16/2026 - 11:47
+HUM,Market - Buy,Humana Inc.,US,7,1.00,USD,Equities,$456.6500,"-$3,196.5500",11/16/2026 - 11:47
+PSX,Market - Buy,Phillips 66,US,11,1.00,USD,Equities,$259.2800,"-$2,852.0800",11/16/2026 - 11:46
+MRNA,Market - Buy,Moderna Inc,US,15,1.00,USD,Equities,$216.2000,"-$3,243.0000",11/16/2026 - 11:45
+RVTY,Market - Buy,Revvity Inc.,US,21,1.00,USD,Equities,$150.3600,"-$3,157.5600",11/16/2026 - 11:44
+VCLT,Market - Buy,"Vanguard Group, Inc. - Vanguard Long-Term Corporate Bond ETF",US,40,1.00,USD,Equities,$69.2000,"-$2,768.0000",11/16/2026 - 11:44
+SWK,Market - Buy,Stanley Black & Decker Inc,US,25,1.00,USD,Equities,$114.0500,"-$2,851.2500",11/16/2026 - 11:44
+TLH,Market - Buy,BlackRock Institutional Trust Company N.A. - iShares 10-20 Year Treasury Bond ETF,US,36,1.00,USD,Equities,$93.6200,"-$3,370.3200",11/16/2026 - 11:42
+SPY,Market - Buy,SSgA Active Trust - SPDR S&P 500 ETF Trust,US,6,1.00,USD,Equities,$745.9400,"-$4,475.6400",11/16/2026 - 11:41
+USO,Market - Sell,United States Commodity Funds LLC - United States Oil Fund,US,-12,1.00,USD,Equities,$141.9300,"$1,703.1600",11/16/2026 - 11:37
+,Cash Correction,,,0,1.00,,,0.0000,"30,000.0000",11/13/2026 - 12:30
+VCLT,Market - Buy,"Vanguard Group, Inc. - Vanguard Long-Term Corporate Bond ETF",US,3,1.00,USD,Equities,$69.3200,-$207.9600,11/13/2026 - 10:22
+DJP,Market - Buy,Barclays Bank PLC - iPath Bloomberg Commodity Total Return ETN,US,7,1.00,USD,Equities,$48.5200,-$339.6400,11/12/2026 - 13:14
+RVTY,Market - Buy,Revvity Inc.,US,5,1.00,USD,Equities,$159.4500,-$797.2500,11/12/2026 - 13:10
+EVRG,Market - Buy,Evergy Inc,US,29,1.00,USD,Equities,$88.0900,"-$2,554.6100",11/11/2026 - 10:51
+FE,Market - Sell,Firstenergy Corp.,US,-56,1.00,USD,Equities,$46.3200,"$2,593.9200",11/11/2026 - 10:50
+PSX,Market - Buy,Phillips 66,US,1,1.00,USD,Equities,$247.8800,-$247.8800,11/10/2026 - 11:02
+DJP,Market - Buy,Barclays Bank PLC - iPath Bloomberg Commodity Total Return ETN,US,7,1.00,USD,Equities,$47.7700,-$334.3900,11/10/2026 - 11:02
+RVTY,Market - Buy,Revvity Inc.,US,3,1.00,USD,Equities,$158.2600,-$474.7800,11/10/2026 - 11:01
+MRNA,Market - Sell,Moderna Inc,US,-1,1.00,USD,Equities,$278.4600,$278.4600,11/09/2026 - 14:28
+USO,Market - Buy,United States Commodity Funds LLC - United States Oil Fund,US,1,1.00,USD,Equities,$143.0100,-$143.0100,11/09/2026 - 14:27
+SWK,Market - Buy,Stanley Black & Decker Inc,US,6,1.00,USD,Equities,$115.8900,-$695.3400,11/06/2026 - 10:34
+SWK,Market - Buy,Stanley Black & Decker Inc,US,7,1.00,USD,Equities,$116.2000,-$813.4000,11/06/2026 - 10:19
+USO,Market - Buy,United States Commodity Funds LLC - United States Oil Fund,US,4,1.00,USD,Equities,$148.3100,-$593.2400,11/06/2026 - 10:09
+RSG,Market - Sell,"Republic Services, Inc.",US,-1,1.00,USD,Equities,$244.3800,$244.3800,11/06/2026 - 10:07
+EXPD,Market - Sell,"Expeditors International Of Washington, Inc.",US,-8,1.00,USD,Equities,$188.6200,"$1,508.9600",11/06/2026 - 09:49
+FE,Dividends,Firstenergy Corp.,US,56,1.00,USD,Equities,$0.4650,$26.0400,11/06/2026 - 00:00
+CRWD,Market - Buy,Crowdstrike Holdings Inc - Ordinary Shares - Class A,US,3,1.00,USD,Equities,$245.6600,-$736.9800,11/04/2026 - 10:42
+USO,Market - Buy,United States Commodity Funds LLC - United States Oil Fund,US,7,1.00,USD,Equities,$154.1500,"-$1,079.0500",11/04/2026 - 10:38
+CPER,Market - Sell,United States Commodity Funds LLC - United States Copper Index Fund,US,-50,1.00,USD,Equities,$38.4800,"$1,924.0000",11/04/2026 - 10:36
+MRNA,Market - Sell,Moderna Inc,US,-1,1.00,USD,Equities,$243.3000,$243.3000,11/04/2026 - 10:35
+HPE,Market - Sell,Hewlett Packard Enterprise Co,US,-25,1.00,USD,Equities,$51.0300,"$1,275.7500",11/04/2026 - 10:35
+PSX,Market - Buy,Phillips 66,US,5,1.00,USD,Equities,$281.9400,"-$1,409.7000",11/02/2026 - 10:12
+MRNA,Market - Buy,Moderna Inc,US,1,1.00,USD,Equities,$223.8400,-$223.8400,11/02/2026 - 10:10
+TRGP,Market - Sell,Targa Resources Corp,US,-3,1.00,USD,Equities,$305.3800,$916.1400,11/02/2026 - 10:09
+TLH,Dividends,BlackRock Institutional Trust Company N.A. - iShares 10-20 Year Treasury Bond ETF,US,254,1.00,USD,Equities,$0.3680,$93.4682,11/02/2026 - 00:00
+VCLT,Dividends,"Vanguard Group, Inc. - Vanguard Long-Term Corporate Bond ETF",US,296,1.00,USD,Equities,$0.3660,$108.3360,11/02/2026 - 00:00
+SGOV,Dividends,iShares Trust - iShares 0-3 Month Treasury Bond ETF,US,60,1.00,USD,Equities,$0.3286,$19.7149,11/02/2026 - 00:00
+CRWD,Market - Buy,Crowdstrike Holdings Inc - Ordinary Shares - Class A,US,3,1.00,USD,Equities,$251.2100,-$753.6300,10/30/2026 - 11:16
+DJP,Market - Buy,Barclays Bank PLC - iPath Bloomberg Commodity Total Return ETN,US,38,1.00,USD,Equities,$51.5200,"-$1,957.7600",10/30/2026 - 11:14
+CPER,Market - Sell,United States Commodity Funds LLC - United States Copper Index Fund,US,-50,1.00,USD,Equities,$39.1000,"$1,955.0000",10/30/2026 - 11:13
+DELL,Market - Sell,Dell Technologies Inc - Ordinary Shares - Class C,US,-2,1.00,USD,Equities,$431.4000,$862.8000,10/30/2026 - 11:01
+COST,Market - Sell,Costco Wholesale Corp,US,-1,1.00,USD,Equities,"$1,009.1100","$1,009.1100",10/30/2026 - 10:55
+HUM,Dividends,Humana Inc.,US,3,1.00,USD,Equities,$0.8850,$2.6550,10/30/2026 - 00:00
+TRGP,Dividends,Targa Resources Corp,US,3,1.00,USD,Equities,$1.2500,$3.7500,10/30/2026 - 00:00
+COST,Market - Buy,Costco Wholesale Corp,US,1,1.00,USD,Equities,$996.0000,-$996.0000,10/29/2026 - 15:17
+FE,Market - Buy,Firstenergy Corp.,US,28,1.00,USD,Equities,$46.8800,"-$1,312.6400",10/29/2026 - 15:16
+FE,Market - Buy,Firstenergy Corp.,US,28,1.00,USD,Equities,$46.4300,"-$1,300.0400",10/28/2026 - 15:53
+FRT,Market - Sell,Federal Realty Investment Trust.,US,-20,1.00,USD,Equities,$108.2500,"$2,165.0000",10/28/2026 - 15:50
+NUE,Market - Sell,Nucor Corp.,US,-2,1.00,USD,Equities,$268.1800,$536.3600,10/27/2026 - 10:27
+TRGP,Market - Buy,Targa Resources Corp,US,3,1.00,USD,Equities,$304.8700,-$914.6100,10/26/2026 - 15:53
+NUE,Market - Sell,Nucor Corp.,US,-3,1.00,USD,Equities,$260.5200,$781.5600,10/26/2026 - 15:24
+SGOV,Market - Sell,iShares Trust - iShares 0-3 Month Treasury Bond ETF,US,-9,1.00,USD,Equities,$100.6500,$905.8500,10/23/2026 - 10:20
+HPE,Market - Buy,Hewlett Packard Enterprise Co,US,12,1.00,USD,Equities,$56.1000,-$673.2000,10/22/2026 - 10:00
+COST,Market - Buy,Costco Wholesale Corp,US,2,1.00,USD,Equities,$989.8600,"-$1,979.7200",10/21/2026 - 10:16
+JNJ,Market - Sell,Johnson & Johnson,US,-9,1.00,USD,Equities,$255.3900,"$2,298.5100",10/21/2026 - 10:12
+HPE,Market - Buy,Hewlett Packard Enterprise Co,US,13,1.00,USD,Equities,$57.9000,-$752.7000,10/21/2026 - 10:07
+AMD,Market - Sell,Advanced Micro Devices Inc.,US,-2,1.00,USD,Equities,$543.5900,"$1,087.1800",10/21/2026 - 10:02
+DELL,Dividends,Dell Technologies Inc - Ordinary Shares - Class C,US,2,1.00,USD,Equities,$0.6300,$1.2600,10/20/2026 - 00:00
+BRK/B,Market - Buy,Berkshire Hathaway Inc. - Ordinary Shares - Class B,US,1,1.00,USD,Equities,$530.7200,-$530.7200,10/16/2026 - 10:49
+MRNA,Market - Buy,Moderna Inc,US,1,1.00,USD,Equities,$213.0900,-$213.0900,10/16/2026 - 10:45
+RSG,Market - Buy,"Republic Services, Inc.",US,2,1.00,USD,Equities,$229.6100,-$459.2200,10/16/2026 - 10:45
+SNA,Market - Buy,"Snap-on, Inc.",US,2,1.00,USD,Equities,$369.4900,-$738.9800,10/16/2026 - 10:06
+VLO,Market - Buy,Valero Energy Corp.,US,3,1.00,USD,Equities,$447.0000,"-$1,341.0000",10/16/2026 - 09:53
+BRK/B,Market - Buy,Berkshire Hathaway Inc. - Ordinary Shares - Class B,US,4,1.00,USD,Equities,$532.9100,"-$2,131.6400",10/15/2026 - 09:54
+EXPD,Market - Buy,"Expeditors International Of Washington, Inc.",US,8,1.00,USD,Equities,$197.9400,"-$1,583.5200",10/15/2026 - 09:53
+MU,Market - Sell,Micron Technology Inc.,US,-1,1.00,USD,Equities,$944.1000,$944.1000,10/14/2026 - 09:42
+MU,Dividends,Micron Technology Inc.,US,1,1.00,USD,Equities,$0.1500,$0.1500,10/14/2026 - 00:00
+CPAY,Market - Sell,Corpay Inc.,US,-3,1.00,USD,Equities,$403.3000,"$1,209.9000",10/13/2026 - 09:53
+AFL,Market - Sell,Aflac Inc.,US,-18,1.00,USD,Equities,$116.3800,"$2,094.8400",10/13/2026 - 09:40
+PG,Market - Sell,Procter & Gamble Co.,US,-12,1.00,USD,Equities,$153.4400,"$1,841.2800",10/13/2026 - 09:34
+MU,Market - Buy,Micron Technology Inc.,US,1,1.00,USD,Equities,"$1,040.1600","-$1,040.1600",10/09/2026 - 10:00
+AMD,Market - Buy,Advanced Micro Devices Inc.,US,2,1.00,USD,Equities,$642.5600,"-$1,285.1200",10/08/2026 - 10:27
+DJP,Market - Buy,Barclays Bank PLC - iPath Bloomberg Commodity Total Return ETN,US,76,1.00,USD,Equities,$52.4000,"-$3,982.4000",10/08/2026 - 09:32
+HUM,Market - Buy,Humana Inc.,US,3,1.00,USD,Equities,$406.1600,"-$1,218.4800",10/06/2026 - 15:58
+CPAY,Market - Buy,Corpay Inc.,US,3,1.00,USD,Equities,$406.4200,"-$1,219.2600",10/06/2026 - 15:55
+TGT,Market - Sell,Target Corp,US,-12,1.00,USD,Equities,$154.1800,"$1,850.1600",10/06/2026 - 15:43
+DELL,Market - Sell,Dell Technologies Inc - Ordinary Shares - Class C,US,-2,1.00,USD,Equities,$574.2600,"$1,148.5200",10/06/2026 - 15:39
+USO,Market - Sell,United States Commodity Funds LLC - United States Oil Fund,US,-28,1.00,USD,Equities,$143.2600,"$4,011.2800",10/02/2026 - 09:35
+MPC,Market - Sell,Marathon Petroleum Corp,US,-4,1.00,USD,Equities,$412.0100,"$1,648.0400",10/02/2026 - 09:32
+VLO,Market - Sell,Valero Energy Corp.,US,-5,1.00,USD,Equities,$404.0300,"$2,020.1500",10/02/2026 - 09:30
+RSG,Dividends,"Republic Services, Inc.",US,9,1.00,USD,Equities,$0.6700,$6.0300,10/02/2026 - 00:00
+FRT,Dividends,Federal Realty Investment Trust.,US,20,1.00,USD,Equities,$1.1600,$23.2000,10/01/2026 - 00:00
+TLH,Dividends,BlackRock Institutional Trust Company N.A. - iShares 10-20 Year Treasury Bond ETF,US,254,1.00,USD,Equities,$0.3580,$90.9216,10/01/2026 - 00:00
+VCLT,Dividends,"Vanguard Group, Inc. - Vanguard Long-Term Corporate Bond ETF",US,296,1.00,USD,Equities,$0.3498,$103.5408,10/01/2026 - 00:00
+SGOV,Dividends,iShares Trust - iShares 0-3 Month Treasury Bond ETF,US,69,1.00,USD,Equities,$0.3005,$20.7377,10/01/2026 - 00:00
+NUE,Market - Buy,Nucor Corp.,US,5,1.00,USD,Equities,$239.5700,"-$1,197.8500",09/30/2026 - 10:22
+SNA,Market - Buy,"Snap-on, Inc.",US,5,1.00,USD,Equities,$368.3200,"-$1,841.6000",09/30/2026 - 10:07
+MRNA,Market - Sell,Moderna Inc,US,-7,1.00,USD,Equities,$189.7500,"$1,328.2500",09/30/2026 - 09:58
+RSG,Market - Buy,"Republic Services, Inc.",US,9,1.00,USD,Equities,$211.4000,"-$1,902.6000",09/30/2026 - 09:52
+PG,Market - Buy,Procter & Gamble Co.,US,12,1.00,USD,Equities,$148.3400,"-$1,780.0800",09/30/2026 - 09:43
+BK,Market - Sell,Bank Of New York Mellon Corp,US,-6,1.00,USD,Equities,$146.5000,$879.0000,09/30/2026 - 09:34
+DUK,Market - Sell,Duke Energy Corp.,US,-21,1.00,USD,Equities,$114.7100,"$2,408.9100",09/30/2026 - 09:34
+O,Market - Sell,Realty Income Corp.,US,-42,1.00,USD,Equities,$54.8700,"$2,304.5400",09/30/2026 - 09:34
+O,Dividends,Realty Income Corp.,US,42,1.00,USD,Equities,$0.2715,$11.4030,09/30/2026 - 00:00
+CPER,Market - Buy,United States Commodity Funds LLC - United States Copper Index Fund,US,100,1.00,USD,Equities,$40.9400,"-$4,094.0000",09/22/2026 - 11:39
+USO,Market - Sell,United States Commodity Funds LLC - United States Oil Fund,US,-28,1.00,USD,Equities,$147.1000,"$4,118.8000",09/22/2026 - 11:30
+AFL,Market - Buy,Aflac Inc.,US,18,1.00,USD,Equities,$115.7800,"-$2,084.0400",09/21/2026 - 12:12
+FRT,Market - Buy,Federal Realty Investment Trust.,US,20,1.00,USD,Equities,$110.4900,"-$2,209.8000",09/21/2026 - 12:11
+TGT,Market - Buy,Target Corp,US,6,1.00,USD,Equities,$158.3300,-$949.9800,09/21/2026 - 12:06
+MPC,Market - Buy,Marathon Petroleum Corp,US,2,1.00,USD,Equities,$416.2900,-$832.5800,09/21/2026 - 12:04
+VLO,Market - Buy,Valero Energy Corp.,US,3,1.00,USD,Equities,$406.5500,"-$1,219.6500",09/21/2026 - 12:02
+DELL,Market - Buy,Dell Technologies Inc - Ordinary Shares - Class C,US,3,1.00,USD,Equities,$578.8500,"-$1,736.5500",09/21/2026 - 11:59
+MRNA,Market - Buy,Moderna Inc,US,6,1.00,USD,Equities,$169.0900,"-$1,014.5400",09/21/2026 - 11:57
+EXPD,Market - Sell,"Expeditors International Of Washington, Inc.",US,-5,1.00,USD,Equities,$191.9000,$959.5000,09/21/2026 - 11:44
+HPE,Market - Sell,Hewlett Packard Enterprise Co,US,-17,1.00,USD,Equities,$60.9500,"$1,036.1500",09/21/2026 - 11:43
+STT,Market - Sell,State Street Corp.,US,-5,1.00,USD,Equities,$183.7800,$918.9000,09/21/2026 - 11:43
+BRK/B,Market - Sell,Berkshire Hathaway Inc. - Ordinary Shares - Class B,US,-4,1.00,USD,Equities,$507.2500,"$2,029.0000",09/21/2026 - 11:24
+CNC,Market - Sell,Centene Corp.,US,-14,1.00,USD,Equities,$65.1100,$911.5400,09/21/2026 - 11:11
+MCD,Market - Sell,McDonald`s Corp,US,-9,1.00,USD,Equities,$247.2300,"$2,225.0700",09/21/2026 - 11:02
+SPY,Dividends,SSgA Active Trust - SPDR S&P 500 ETF Trust,US,71,1.00,USD,Equities,$1.8888,$134.1072,09/18/2026 - 00:00
+HPE,Dividends,Hewlett Packard Enterprise Co,US,17,1.00,USD,Equities,$0.1425,$2.4225,09/17/2026 - 00:00
+KO,Dividends,Coca-Cola Co,US,28,1.00,USD,Equities,$0.5300,$14.8400,09/15/2026 - 00:00
+SGOV,Stop - Buy,iShares Trust - iShares 0-3 Month Treasury Bond ETF,US,69,1.00,USD,Equities,$100.5300,"-$6,936.5700",09/14/2026 - 15:28
+USO,Stop - Buy,United States Commodity Funds LLC - United States Oil Fund,US,56,1.00,USD,Equities,$155.4600,"-$8,705.7600",09/14/2026 - 15:19
+JNJ,Stop - Buy,Johnson & Johnson,US,9,1.00,USD,Equities,$267.4800,"-$2,407.3200",09/14/2026 - 15:16
+LIN,Stop - Buy,Linde Plc.,US,5,1.00,USD,Equities,$464.6900,"-$2,323.4500",09/14/2026 - 15:14
+KO,Stop - Buy,Coca-Cola Co,US,28,1.00,USD,Equities,$89.2100,"-$2,497.8800",09/14/2026 - 15:14
+MCD,Stop - Buy,McDonald`s Corp,US,9,1.00,USD,Equities,$258.1300,"-$2,323.1700",09/14/2026 - 15:13
+O,Stop - Buy,Realty Income Corp.,US,42,1.00,USD,Equities,$59.4600,"-$2,497.3200",09/14/2026 - 15:12
+L,Stop - Buy,Loews Corp.,US,23,1.00,USD,Equities,$108.8300,"-$2,503.0900",09/14/2026 - 15:11
+DUK,Stop - Buy,Duke Energy Corp.,US,21,1.00,USD,Equities,$118.9900,"-$2,498.7900",09/14/2026 - 15:09
+REG,Stop - Buy,Regency Centers Corporation,US,33,1.00,USD,Equities,$74.6800,"-$2,464.4400",09/14/2026 - 15:08
+ATO,Stop - Buy,Atmos Energy Corp.,US,15,1.00,USD,Equities,$164.0100,"-$2,460.1500",09/14/2026 - 15:08
+BRK/B,Stop - Buy,Berkshire Hathaway Inc. - Ordinary Shares - Class B,US,4,1.00,USD,Equities,$514.8700,"-$2,059.4800",09/14/2026 - 15:07
+BK,Stop - Buy,Bank Of New York Mellon Corp,US,6,1.00,USD,Equities,$157.6000,-$945.6000,09/14/2026 - 15:04
+EXPD,Stop - Buy,"Expeditors International Of Washington, Inc.",US,5,1.00,USD,Equities,$193.3700,-$966.8500,09/14/2026 - 15:03
+TGT,Stop - Buy,Target Corp,US,6,1.00,USD,Equities,$159.4200,-$956.5200,09/14/2026 - 15:02
+STT,Stop - Buy,State Street Corp.,US,5,1.00,USD,Equities,$188.4400,-$942.2000,09/14/2026 - 15:01
+MPC,Stop - Buy,Marathon Petroleum Corp,US,2,1.00,USD,Equities,$392.2500,-$784.5000,09/14/2026 - 15:01
+CNC,Stop - Buy,Centene Corp.,US,14,1.00,USD,Equities,$69.5200,-$973.2800,09/14/2026 - 15:00
+VLO,Stop - Buy,Valero Energy Corp.,US,2,1.00,USD,Equities,$379.2400,-$758.4800,09/14/2026 - 14:59
+HPE,Stop - Buy,Hewlett Packard Enterprise Co,US,17,1.00,USD,Equities,$56.7400,-$964.5800,09/14/2026 - 14:58
+MRNA,Stop - Buy,Moderna Inc,US,6,1.00,USD,Equities,$146.2100,-$877.2600,09/14/2026 - 14:57
+DELL,Stop - Buy,Dell Technologies Inc - Ordinary Shares - Class C,US,1,1.00,USD,Equities,$545.3000,-$545.3000,09/14/2026 - 14:42
+TLH,Market - Buy,BlackRock Institutional Trust Company N.A. - iShares 10-20 Year Treasury Bond ETF,US,254,1.00,USD,Equities,$95.2600,"-$24,196.0400",09/14/2026 - 14:32
+SPY,Market - Buy,SSgA Active Trust - SPDR S&P 500 ETF Trust,US,71,1.00,USD,Equities,$762.0700,"-$54,106.9700",09/14/2026 - 14:31
+VCLT,Market - Buy,"Vanguard Group, Inc. - Vanguard Long-Term Corporate Bond ETF",US,296,1.00,USD,Equities,$70.8900,"-$20,983.4400",09/14/2026 - 14:30
