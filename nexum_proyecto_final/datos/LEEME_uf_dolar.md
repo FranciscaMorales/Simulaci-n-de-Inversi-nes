@@ -29,4 +29,6 @@ Por eso tampoco hay filas mensuales de UF para 2021 (12 meses) ni de dólar para
 
 Fuera de esos huecos, la UF no tiene ningún hueco de más de 7 días. Los únicos otros huecos del dólar son de 5 días, en Fiestas Patrias (2013, 2018, 2019 y 2024), porque el dólar observado no se publica en feriados ni fines de semana.
 
+Nuevo intento el 27-11-2026 (`/api/dolar`, `/api/uf`, `/api/dolar/2020`, `/api/uf/2021`, 3 veces cada una, en serie): todas fallaron con la conexión reseteada durante el saludo TLS con mindicador.cl, así que los CSV no cambiaron.
+
 Para completar, hay que volver a descargar `/api/uf/2021` y `/api/dolar/2020` y regenerar los CSV.
