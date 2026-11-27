@@ -49,7 +49,7 @@ agf = sum(AGF[k] * MC0.ajustar_media(ar[k].dropna(), CMA[k]).reindex(K.IDX) for 
 _, nex, o = M.series_cartera(W_A); cols = ["P(Educación)", "P(Villarrica)", "P(Herencia)", "P(3 objetivos)"]
 base = M.simular(nex, "META", ordenes_ano=o); print("Nexum base:", {k: round(base[k], 4) for k in cols})
 filas = []
-for tac in [0, 0.0005, 0.001, 0.0015, 0.002, 0.0025, 0.005, 0.0075, 0.01, 0.0125, 0.0147, 0.0175, 0.021, 0.025]:
+for tac in [0, 0.0005, 0.001, 0.0015, 0.002, 0.0025, 0.005, 0.0075, 0.01, 0.0125, 0.0147, 0.015, 0.0167, 0.0175, 0.021, 0.025, 0.027, 0.03]:
     rr = M.simular(agf, "META", dr=-tac); filas.append({"TAC AGF": tac, **{k: rr[k] for k in cols}})
 T = pd.DataFrame(filas); R["agf_tac"] = T; R["nexum_base_mc"] = {k: base[k] for k in cols}
 y = T["P(3 objetivos)"].values; xs = T["TAC AGF"].values; nb = base["P(3 objetivos)"]

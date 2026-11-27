@@ -32,3 +32,6 @@ Fuera de esos huecos, la UF no tiene ningún hueco de más de 7 días. Los únic
 Nuevo intento el 27-11-2026 (`/api/dolar`, `/api/uf`, `/api/dolar/2020`, `/api/uf/2021`, 3 veces cada una, en serie): todas fallaron con la conexión reseteada durante el saludo TLS con mindicador.cl, así que los CSV no cambiaron.
 
 Para completar, hay que volver a descargar `/api/uf/2021` y `/api/dolar/2020` y regenerar los CSV.
+
+## Actualización 27-nov-2026 (dólar observado)
+Del 14 al 27 de noviembre de 2026 se agregaron desde el export del Banco Central de Chile (Indicadores diarios, dólar observado, año 2026, archivo Indicador.xls subido por el grupo). Los días ya presentes coinciden con mindicador.cl.

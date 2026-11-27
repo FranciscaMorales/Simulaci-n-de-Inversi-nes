@@ -105,12 +105,12 @@ T = H["agf_tac"].rename(columns={"P(3 objetivos)": "P(3 metas)"})
 f = tabla_py(ws, 4, 1, T, {"TAC AGF": "0.00%"})
 put(ws, "G4", "Nexum (USD 10 por orden, regla del IPS): P(3 metas)", F_B); put(ws, "H4", H["nexum_base_mc"]["P(3 objetivos)"], F_B, PCT1, FILL_PY)
 put(ws, "G5", "TAC de equilibrio (AGF = Nexum)", F_B); put(ws, "H5", H["tac_equilibrio"], F_B, "0.00%", FILL_KEY)
-put(ws, "G6", "TAC usada como base (mediana de fondos balanceados; verificar en el portal de la CMF)", F_N); put(ws, "H6", 0.0147, F_IN, "0.00%", FILL_KEY)
+put(ws, "G6", "TAC base: mediana retail, Balanceado Agresivo (CMF 2023, Tabla 2; la AGF tiene 85% en renta variable)", F_N); put(ws, "H6", 0.027, F_IN, "0.00%", FILL_KEY)
 put(ws, "G7", "P(3 metas) de la AGF con la TAC base (interpolada)", F_N)
-put(ws, "H7", "=FORECAST(H6,INDEX(E5:E18,MATCH(H6,A5:A18,1)):INDEX(E5:E18,MATCH(H6,A5:A18,1)+1),INDEX(A5:A18,MATCH(H6,A5:A18,1)):INDEX(A5:A18,MATCH(H6,A5:A18,1)+1))", F_B, PCT1)
+put(ws, "H7", "=FORECAST(H6,INDEX(E5:E22,MATCH(H6,A5:A22,1)):INDEX(E5:E22,MATCH(H6,A5:A22,1)+1),INDEX(A5:A22,MATCH(H6,A5:A22,1)):INDEX(A5:A22,MATCH(H6,A5:A22,1)+1))", F_B, PCT1)
 for i, t in enumerate(["Lectura: con cualquier TAC sobre ~0,11% anual, la AGF cumple las 3 metas en igual o menor proporción que Nexum.",
                        "El costo de Nexum incluye solo las transacciones (USD 10 por orden); no incluye un honorario de asesoría.",
-                       "Fuente de la TAC: pendiente de verificar en el portal de la CMF (Informe de Costos de Inversión en Fondos Mutuos)."], 9):
+                       "Fuentes: CMF, Informe de Costos de Inversión en Fondos Mutuos 2023, Tabla 2 (retail, sep-2023): Balanceado Agresivo p20 1,5%, mediana 2,7%, p80 3,7%. AAFM, TAC ago-2025, Cuadro 3: Balanceado Agresivo mediana 1,67%; Cuadro 1: Balanceado mediana 1,47%."], 9):
     put(ws, f"G{i}", t, F_S)
 
 # ===================== 4. AGF vs Nexum: desempleo y palancas =====================
@@ -290,14 +290,15 @@ put(ws, f"L{b0+5}", "Benchmark del período (comprar y mantener)", F_B); put(ws,
 put(ws, f"L{b0+6}", "Retorno activo del período (TWR − benchmark)", F_B); put(ws, f"M{b0+6}", f"=M15-M{b0+5}", F_B, PCT)
 # UF
 u0 = b0 + 8; cab(ws, u0, 12, ["Medido en UF (moneda funcional)", "Valor"])
-uf = [("Dólar observado 14-sep (CLP)", 940.91, F_IN, NUM), ("Dólar observado al corte (CLP) · provisorio: 13-nov", 992.48, F_IN, NUM),
+uf = [("Dólar observado 14-sep (CLP)", 940.91, F_IN, NUM), ("Dólar observado 25-nov (CLP, Banco Central)", 1025.06, F_IN, NUM),
       ("UF 14-sep (CLP)", 40926.41, F_IN, NUM), ("UF 25-nov (CLP)", 41405.45, F_IN, NUM),
       ("Variación USD/UF", f"=(M{u0+2}/M{u0+1})/(M{u0+4}/M{u0+3})-1", F_N, PCT),
       ("TWR en UF", f"=(1+M15)*(1+M{u0+5})-1", F_B, PCT), ("Benchmark en UF", f"=(1+M{b0+5})*(1+M{u0+5})-1", F_N, PCT),
-      ("Forward vendido USD 104.000 a CLP 963,08: valor a la fecha (USD)", f"=Supuestos!B21*(Supuestos!B23-M{u0+2})/M{u0+2}", F_N, USD)]
+      ("Forward vendido USD 104.000 a CLP 963,08: valor a la fecha (USD)", f"=Supuestos!B21*(Supuestos!B23-M{u0+2})/M{u0+2}", F_N, USD),
+      ("Dólar con el que la pérdida del forward iguala la reserva en SGOV (CLP)", f'=Supuestos!B21*Supuestos!B23/(Supuestos!B21-SUMIFS($G$5:$G${NP},$A$5:$A${NP},"SGOV"))', F_N, NUM)]
 for i, (a, v, ft, fm) in enumerate(uf, u0 + 1): put(ws, f"L{i}", a); put(ws, f"M{i}", v, ft, fm, FILL_KEY if "TWR en UF" in a else None)
 # por clase
-c0 = u0 + 11; cab(ws, c0, 12, ["G/P por clase (USD)", "G/P total"])
+c0 = u0 + 12; cab(ws, c0, 12, ["G/P por clase (USD)", "G/P total"])
 for i, cl in enumerate(["Núcleo", "Low-Volatility (acciones)", "Momentum (acciones)", "Commodities", "Reserva (SGOV)"], c0 + 1):
     put(ws, f"L{i}", cl); put(ws, f"M{i}", f"=SUMIFS($H$5:$H${NP},$B$5:$B${NP},L{i})", fmt=USD)
 put(ws, f"L{c0+7}", "Clasificación Low-Vol / Momentum de las acciones: a confirmar con el grupo (StockTrak no rotula el sleeve).", F_S)
